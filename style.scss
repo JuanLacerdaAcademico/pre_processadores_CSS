@@ -1,11 +1,11 @@
 // 1. Definição de Variáveis (Cores e Tamanhos)
 $cor-fundo-pagina: #f0f2f5;
 $cor-fundo-cartao: #ffffff;
-$cor-primaria: #2563eb;
+$cor-primaria: #006935;
 $cor-secundaria: #64748b;
 $cor-texto: #334155;
 
-$largura-cartao: 340px;
+$largura-cartao: 360px;
 $espacamento-interno: 24px;
 $raio-borda: 12px;
 
@@ -25,7 +25,7 @@ body {
 }
 
 // 2. Aninhamento (Nesting) das regras do cartão
-.card {
+.cartao {
   background-color: $cor-fundo-cartao;
   width: $largura-cartao;
   padding: $espacamento-interno;
@@ -33,20 +33,20 @@ body {
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
 
   // Elementos internos aninhados dentro de .card
-  .card-title {
+  .cartao-titulo {
     color: $cor-primaria;
     font-size: $fonte-titulo;
     margin: 0 0 8px 0;
   }
 
-  .card-subtitle {
+  .cartao-subtitulo {
     color: $cor-secundaria;
     font-size: $fonte-subtitulo;
     font-weight: normal;
     margin: 0 0 16px 0;
   }
 
-  .card-text {
+  .cartao-texto {
     color: $cor-texto;
     font-size: $fonte-texto;
     line-height: 1.5;
